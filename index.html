@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>RuangNyata</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>RuangNyata</h1>
+
+<div id="auth">
+  <input type="email" id="email" placeholder="Email">
+  <input type="password" id="password" placeholder="Password">
+  <button onclick="register()">Register</button>
+  <button onclick="login()">Login</button>
+</div>
+
+<div id="dashboard" style="display:none;">
+  <h2>Welcome</h2>
+  <p>Coins: <span id="coins">0</span></p>
+  <button onclick="createRoom()">Create Room</button>
+  <button onclick="logout()">Logout</button>
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
